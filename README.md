@@ -1,70 +1,66 @@
-# Getting Started with Create React App
+# Mayowa Makinde Portfolio (2022)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+My first portfolio site. It is a personal site with a home page, an about section, a list of my frameworks and languages, and a projects page with live links to each project and its GitHub repo.
 
-## Available Scripts
+## Status
 
-In the project directory, you can run:
+This is an old portfolio and it is no longer my current one. My current portfolio is [mayowamakinde.dev](https://www.mayowamakinde.dev), built from the [mayowacv](https://github.com/mayormankind/mayowacv) repo. This site still runs at [mankind-portfolio.vercel.app](https://mankind-portfolio.vercel.app/).
 
-### `npm start`
+## What the site has
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Home: a short intro as a software engineer with a Mail Me button that opens an email to mayowamakinde23@gmail.com
+- About: a photo and a short bio
+- Frameworks and Languages: React, React Native, TypeScript, JavaScript, HTML, CSS and Tailwind CSS
+- Projects: a project list that can be filtered by Front-end, Full Stack and Games, with a live link and a GitHub link on each card
+- Contact footer: links to GitHub, email, Instagram, LinkedIn and YouTube
+- Dashboard: an admin page at `/dashboard` to add, edit and delete projects
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Projects listed
 
-### `npm test`
+The repo holds a list of nine projects in `src/Components/Constants.jsx`:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- EIT's Website: the official site of Essential Interlink Technologies, an engineering and electronics company
+- FaithStream: the Lightgram app, a central web app for a readers community
+- HoistMe: a CMS to create a free business portfolio
+- ResCALC: a resistor value calculator that uses the color band code
+- Pick n' Toe: a multiplayer Tic-Tac-Toe game
+- HillTop Snake: a Snake game for PC
+- Mongfrens: an anonymous messaging app with a timer for self-destructing messages
+- WordList: a character randomizer that gives all possible combinations of a set of characters
+- Todo App: a simple to-do app
 
-### `npm run build`
+Note that the Projects page does not read this list. It loads projects live from the `mankind-projects` collection in Firestore, so what visitors see depends on that database.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Tech stack
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- React 18 with Vite 4
+- Chakra UI 2 for components and dark mode
+- Firebase 10 with Firestore for the project list
+- React Router 6
+- Framer Motion for reveal animations
+- react-icons
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Run it locally
 
-### `npm run eject`
+```bash
+npm install
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Open [http://localhost:5173](http://localhost:5173) in your browser. The Firebase config lives in `src/firebase.js`.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Build it with:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm run build
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Things that are out of date
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- The About text says 3 years of experience. That was written in 2023 and it is no longer current.
+- The Instagram link in the footer goes to the Instagram home page, not to a profile.
+- The LinkedIn link is missing `/in/` in the URL, so it does not open the profile.
+- The HillTop Snake entry says a mobile version is coming soon. That was never added here.
+- The Fullstack category description repeats the Games description by mistake.
+- The dashboard at `/dashboard` has no sign in check, so anyone who finds the URL can add, edit or delete projects. That is worth fixing or removing if the site stays live.
+- A scratch file called `txt.txt` holds an old unused snippet from February 2023.
