@@ -54,13 +54,3 @@ Build it with:
 ```bash
 npm run build
 ```
-
-## Things that are out of date
-
-- The About text says 3 years of experience. That was written in 2023 and it is no longer current.
-- The Instagram link in the footer goes to the Instagram home page, not to a profile.
-- The LinkedIn link is missing `/in/` in the URL, so it does not open the profile.
-- The HillTop Snake entry says a mobile version is coming soon. That was never added here.
-- The Fullstack category description repeats the Games description by mistake.
-- The dashboard at `/dashboard` has no sign in check, so anyone who finds the URL can add, edit or delete projects. That is worth fixing or removing if the site stays live.
-- A scratch file called `txt.txt` holds an old unused snippet from February 2023.
